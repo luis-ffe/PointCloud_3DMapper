@@ -1,9 +1,8 @@
 # PointCloud_3DMapper
 ESP32 project with the objective of 3D mapping house divisions.
 
-# 8x8 ToF LiDAR Mapper (WIP)
-
-## Goal
+## 8x8 ToF LiDAR Mapper (WIP)
+**Goal:**
 The goal is to move beyond a simple sensor-read and create a self-contained mapping unit that handles its own geometry and noise filtering.
 
 - **Edge Computing:** Offload all 3D rotation matrices and coordinate projections to the ESP32’s internal FPU.
@@ -35,6 +34,15 @@ The coordinates are then transformed into **World Space** via a rotation matrix 
 *   **Visualizer:** Processing 4 (Java / P3D)
 *   **Communication:** High-speed Serial (115200 baud)
 *   **Libraries:** `SparkFun_VL53L5CX`, `Adafruit_ADXL345_U`, `PeasyCam`
+
+## Images
+
+<img width="1193" height="871" alt="liveCeillingFlatSurface" src="https://github.com/user-attachments/assets/0ae5a94e-3f21-4dc3-ac6a-5f879c0a03d9" />
+
+---
+
+<img width="798" height="573" alt="liveCeilingEdge" src="https://github.com/user-attachments/assets/58d4d91c-d6ec-442b-be5c-804bfe91709b" />
+
 
 ---
 *Note: This is a Work in Progress. Contributions and suggestions for better outlier removal algorithms are welcome!*
