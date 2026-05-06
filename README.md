@@ -46,3 +46,4 @@ The coordinates are then transformed into **World Space** via a rotation matrix 
 
 ---
 *Note: This is a Work in Progress. Contributions and suggestions for better outlier removal algorithms are welcome!*
+*Note: Mirror fuck with the readings.*
